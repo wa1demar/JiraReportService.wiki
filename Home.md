@@ -1,3 +1,3 @@
 # Jira Report Service
 
-* Reports
+* [Reports](reports)
