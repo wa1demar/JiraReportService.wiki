@@ -1,4 +1,5 @@
 ##### 1. [List reports](#list-reports)
+##### 2. [Add report](#add-report)
 
 ### List reports
 
@@ -37,6 +38,56 @@ Success response:
           "fullName": "Anower Admin"
         }
       ]
+    }
+  ]
+}
+```
+
+### Add report
+
+**Add new report**
+
+* **Method:** POST
+* **URL:** /rest/v1/reports
+* **Required in header:** 
+* **Optional parameters:** 
+
+Request
+```json
+{
+  "admins": ["vbalazh", "mkoshelya"],
+  "boardId": 2,
+  "creator": "admin",
+  "title": "Test",
+  "typeId": 1
+}
+
+```
+
+Success response:
+```json
+{
+  "id": 8,
+  "title": "Test",
+  "creator": "admin",
+  "creatorId": null,
+  "boardId": 2,
+  "boardName": null,
+  "createdDate": null,
+  "updatedDate": null,
+  "closedDate": null,
+  "typeId": null,
+  "closed": false,
+  "admins": [
+    {
+      "fullName": "Vasyl Balazh",
+      "login": "vbalazh",
+      "jiraUserId": null
+    },
+    {
+      "fullName": "Maksim Koshelya",
+      "login": "mkoshelya",
+      "jiraUserId": null
     }
   ]
 }
