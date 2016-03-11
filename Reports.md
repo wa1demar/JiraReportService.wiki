@@ -1,5 +1,6 @@
 ##### 1. [List reports](#list-reports)
 ##### 2. [Add report](#add-report)
+##### 3. [Get report](#get-report)
 
 ### List reports
 
@@ -63,6 +64,42 @@ Request
 }
 
 ```
+
+Success response:
+```json
+{
+  "id": 8,
+  "title": "Test",
+  "creator": "admin",
+  "creatorId": null,
+  "boardId": 2,
+  "boardName": null,
+  "createdDate": null,
+  "updatedDate": null,
+  "closedDate": null,
+  "typeId": null,
+  "closed": false,
+  "admins": [
+    {
+      "fullName": "Vasyl Balazh",
+      "login": "vbalazh",
+      "jiraUserId": null
+    },
+    {
+      "fullName": "Maksim Koshelya",
+      "login": "mkoshelya",
+      "jiraUserId": null
+    }
+  ]
+}
+```
+
+### Get report
+
+* **Method:** GET
+* **URL:** /rest/v1/reports/{id}
+* **Required in header:** 
+* **Optional parameters:** 
 
 Success response:
 ```json
