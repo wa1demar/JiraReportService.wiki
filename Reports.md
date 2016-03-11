@@ -1,6 +1,7 @@
 ##### 1. [List reports](#list-reports)
 ##### 2. [Add report](#add-report)
 ##### 3. [Get report](#get-report)
+##### 4. [Delete report](#delete-report)
 
 ### List reports
 
@@ -129,3 +130,11 @@ Success response:
   ]
 }
 ```
+
+### Delete report
+
+* **Method:** DELETE
+* **URL:** /rest/v1/reports/{id}
+* **Required in header:** 
+* **Optional parameters:** 
+
