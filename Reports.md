@@ -1,7 +1,8 @@
 ##### 1. [List reports](#list-reports)
 ##### 2. [Add report](#add-report)
 ##### 3. [Get report](#get-report)
-##### 4. [Delete report](#delete-report)
+##### 4. [Update report](#update-report)
+##### 5. [Delete report](#delete-report)
 
 ### List reports
 
@@ -125,6 +126,54 @@ Success response:
     {
       "fullName": "Maksim Koshelya",
       "login": "mkoshelya",
+      "jiraUserId": null
+    }
+  ]
+}
+```
+
+### Update report
+
+* **Method:** PUT
+* **URL:** /rest/v1/reports/{id}
+* **Required in header:** 
+* **Optional parameters:** 
+
+Request
+```json
+{
+  "id": 12,
+  "title": "Qwerty",
+  "creator": "admin",
+  "boardId": 3,
+  "boardName": "test",
+  "createdDate": "2016-02-12",
+  "updatedDate": null,
+  "closedDate": "2016-02-12",
+  "typeId": 1,
+  "closed": false,
+  "admins": ["Kvovk"]
+}
+
+```
+
+Success response:
+```json
+{
+  "id": 12,
+  "title": "Qwerty",
+  "creator": "admin",
+  "boardId": 3,
+  "boardName": null,
+  "createdDate": null,
+  "updatedDate": null,
+  "closedDate": null,
+  "typeId": 1,
+  "closed": false,
+  "admins": [
+    {
+      "fullName": "Kate Vovk",
+      "login": "Kvovk",
       "jiraUserId": null
     }
   ]
