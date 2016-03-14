@@ -1,5 +1,6 @@
 ##### 1. [List by ReportID](#list-by-reportid)
 ##### 2. [Add New Sprint](#add-new-sprint)
+##### 3. [Delete Sprint](#delete-sprint)
 
 ### List by ReportID
 
@@ -65,3 +66,11 @@ Success response:
   "showUat": false
 }
 ```
+
+### Delete Sprint
+
+* **Method:** DELETE
+* **URL:** /v1/reports/{report_id}/sprints/{id}
+* **Required in header:** 
+* **Optional parameters:** 
+
