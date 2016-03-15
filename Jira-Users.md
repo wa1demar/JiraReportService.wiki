@@ -25,6 +25,7 @@ Success response:
       "fullName": "Radim Beloborodov",
       "login": "rbeloborodov",
       "jiraUserId": null
-    }  ]
+    }  
+  ]
 }
 ```
