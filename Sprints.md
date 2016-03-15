@@ -15,16 +15,14 @@ Success response:
   "sprints": [
     {
       "id": 1,
-      "reportId": 1,
-      "agileSprintId": 2,
-      "notCountTarget": 2,
-      "name": "test",
-      "state": null,
-      "type": 1,
-      "startDate": 1457716541094,
-      "endDate": 1457716542531,
-      "completeDate": 1457716544830,
-      "showUat": 1
+      "name": "name",
+      "notCountTarget": false,
+      "showUat": false,
+      "state": "active",
+      "type": 0,
+      "endDate": 1458856800000,
+      "startDate": 1458079200000,
+      "reportId": 1
     }
   ]
 }
