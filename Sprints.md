@@ -1,6 +1,7 @@
 ##### 1. [List by ReportID](#list-by-reportid)
 ##### 2. [Add New Sprint](#add-new-sprint)
-##### 3. [Delete Sprint](#delete-sprint)
+##### 3. [Update Sprint](#update-sprint)
+##### 4. [Delete Sprint](#delete-sprint)
 
 ### List by ReportID
 
@@ -62,6 +63,43 @@ Success response:
   "endDate": 1458856800000,
   "completeDate": null,
   "showUat": false
+}
+```
+
+### Update Sprint
+
+* **Method:** PUT
+* **URL:** /v1/reports/{report_id}/sprints/{sprint_id}
+* **Required in header:** 
+* **Optional parameters:** 
+
+Request
+```json
+{
+  "id": 1,
+  "name": "sprint 1",
+  "notCountTarget": false,
+  "showUat": true,
+  "state": "active",
+  "type": 0,
+  "endDate": 1458856800000,
+  "startDate": 1458079200000,
+  "reportId": 1
+}
+```
+
+Success response:
+```json
+{
+  "id": 1,
+  "name": "sprint 1",
+  "notCountTarget": false,
+  "showUat": true,
+  "state": "active",
+  "type": 0,
+  "endDate": 1458856800000,
+  "startDate": 1458079200000,
+  "reportId": 1
 }
 ```
 
