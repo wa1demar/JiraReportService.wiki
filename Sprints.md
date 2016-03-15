@@ -1,7 +1,8 @@
 ##### 1. [List by ReportID](#list-by-reportid)
 ##### 2. [Add New Sprint](#add-new-sprint)
 ##### 3. [Update Sprint](#update-sprint)
-##### 4. [Delete Sprint](#delete-sprint)
+##### 4. [Get Sprint](#add-sprint)
+##### 5. [Delete Sprint](#delete-sprint)
 
 ### List by ReportID
 
@@ -31,7 +32,7 @@ Success response:
 
 ### Add New Sprint
 
-* **Method:** Post
+* **Method:** POST
 * **URL:** /v1/reports/{report_id}/sprints
 * **Required in header:** 
 * **Optional parameters:** 
@@ -103,10 +104,32 @@ Success response:
 }
 ```
 
+### Get Sprint
+
+* **Method:** GET
+* **URL:** /v1/reports/{report_id}/sprints/{sprint_id}
+* **Required in header:** 
+* **Optional parameters:** 
+
+Success response:
+```json
+{
+  "id": 1,
+  "name": "sprint 2",
+  "notCountTarget": false,
+  "showUat": true,
+  "state": "active",
+  "type": 0,
+  "endDate": 1458856800000,
+  "startDate": 1458079200000,
+  "reportId": 1
+}
+```
+
 ### Delete Sprint
 
 * **Method:** DELETE
-* **URL:** /v1/reports/{report_id}/sprints/{id}
+* **URL:** /v1/reports/{report_id}/sprints/{sprint_id}
 * **Required in header:** 
 * **Optional parameters:** 
 
