@@ -20,12 +20,12 @@ Success response:
       "completeDate": 1407339884827
     },
     {
-      "id": 205,
+      "id": 229,
       "name": "Sprint 2",
-      "state": "closed",
-      "startDate": 1407339904980,
-      "endDate": 1408286400000,
-      "completeDate": 1408373222310
+      "state": "active",
+      "startDate": 1457950078789,
+      "endDate": 1461578820000,
+      "completeDate": null
     }
   ]
 }
