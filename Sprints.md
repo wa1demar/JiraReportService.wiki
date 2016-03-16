@@ -71,7 +71,7 @@ Success response:
 ### Add New Sprint With Team
 
 * **Method:** POST
-* **URL:** /rest/v1/reports/1/sprints_with_team
+* **URL:** /rest/v1/reports/{report_id}/sprints_with_team
 * **Required in header:** 
 * **Optional parameters:** 
 
